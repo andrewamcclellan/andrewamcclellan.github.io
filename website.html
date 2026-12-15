@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andrew McClellan</title>
+<meta name="claude:search" content="One-page academic homepage for Andrew McClellan, Associate Professor of Economics at Chicago Booth. Shows a photo, a CV link and email address, then lists of publications, working papers and work in progress. Minimal white layout styled after Beamer lecture slides: sans-serif type, a CV-style layout with maroon section labels in the left margin, thin maroon rules, black titles. Personal website, faculty page, research page.">
+<meta name="description" content="Andrew McClellan, Associate Professor of Economics, University of Chicago Booth School of Business.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: CV-style page. A narrow left column holds the photo and the section
+   labels; the name and the papers share the right column. Sans-serif text, maroon as the only accent. */
+:root{
+  color-scheme: light;
+  --paper:#ffffff;
+  --ink:#111111;
+  --muted:#4a4a4a;
+  --structure:#0000ff;   /* the slides' highlight blue */
+  --maroon:#800000;      /* UChicago maroon */
+  --rule:#800000;
+  --alert:#ff1818;       /* the slides' highlight red */
+  --sans:"Source Sans 3","Helvetica Neue",Arial,sans-serif;
+  --side:160px;
+  --gap:2rem;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17.5px;font-weight:400;line-height:1.5;-webkit-font-smoothing:antialiased}
+.frame{max-width:860px;margin:0 auto;padding:clamp(2.5rem,7vw,4.5rem) 20px 3rem;display:flex;flex-direction:column;gap:2.75rem}
+a{color:var(--structure);text-decoration:none}
+a:hover{color:var(--alert);text-decoration:underline;text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--structure);outline-offset:3px;border-radius:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="frame">
+
+<style>
+.top{display:flex;gap:var(--gap);align-items:center;flex-wrap:wrap}
+.photo{width:var(--side);height:var(--side);flex:none;border-radius:0;background:#f1f1f1;color:var(--muted);display:grid;place-items:center;font-size:2.2rem;font-weight:300;letter-spacing:.04em;overflow:hidden;position:relative}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.who{flex:1 1 260px;min-width:0}
+h1{margin:0 0 .25rem;font-size:clamp(1.7rem,5vw,2.05rem);font-weight:400;line-height:1.15;letter-spacing:-.01em;color:var(--ink);text-wrap:balance}
+.who p{margin:0;color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;gap:.35rem 1.25rem;margin-top:.8rem}
+.links span{color:var(--muted)}
+.links a{color:var(--ink);text-decoration:none}
+.links a:hover{color:var(--maroon);text-decoration:none}
+</style>
+<header class="top">
+  <!-- EDIT: put your photo next to this file as photo.jpg. Initials show until it is there. -->
+  <div class="photo">AM<img src="photo.jpg" alt="Andrew McClellan" onerror="this.remove()"></div>
+  <div class="who">
+    <h1>Andrew McClellan</h1>
+    <p>Associate Professor of Economics</p>
+    <p>University of Chicago Booth School of Business</p>
+    <nav class="links" aria-label="Links">
+      <!-- EDIT: put your CV next to this file as cv.pdf -->
+      <a href="cv.pdf">CV</a>
+      <span>andrew.mcclellan@chicagobooth.edu</span>
+    </nav>
+  </div>
+</header>
+
+<style>
+section{display:grid;grid-template-columns:var(--side) minmax(0,1fr);gap:.9rem var(--gap);border-top:1px solid var(--rule);padding-top:1.15rem}
+section h2{margin:0;font-size:1rem;font-weight:400;line-height:1.5;color:var(--maroon)}
+@media (max-width:560px){section{grid-template-columns:1fr}}
+.papers{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.95rem}
+.t{font-weight:400}
+a.t{color:var(--ink)}
+a.t:hover{color:var(--ink);text-decoration:underline}
+.d{display:block;color:var(--muted);font-size:.94em}
+.d i{font-style:italic}
+</style>
+<section aria-labelledby="pubs">
+  <h2 id="pubs">Publications</h2>
+  <ul class="papers">
+    <li>
+      <a class="t" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5422416">Regulating Dynamic Contracts</a>
+      <span class="d">with Dhruva Bhaskar</span>
+      <span class="d"><i>Econometrica</i>, forthcoming</span>
+    </li>
+    <li>
+      <a class="t" href="https://doi.org/10.1016/j.jet.2025.105968">The Dynamics of Project Standards</a>
+      <span class="d"><i>Journal of Economic Theory</i>, 2025</span>
+    </li>
+    <li>
+      <span class="t">Dynamic Outside Options and Optimal Negotiation Strategies</span>
+      <span class="d"><i>American Economic Review</i>, 2024</span>
+    </li>
+    <li>
+      <span class="t">Regulation Design in Insurance Markets</span>
+      <span class="d">with Dhruva Bhaskar and Evan Sadler</span>
+      <span class="d"><i>American Economic Review</i>, 2023</span>
+    </li>
+    <li>
+      <span class="t">Knowing Your Opponents: Information Disclosure and Auction Design</span>
+      <span class="d"><i>Games and Economic Behavior</i>, 2023</span>
+    </li>
+    <li>
+      <a class="t" href="https://doi.org/10.3982/ECTA17021">Experimentation and Approval Mechanisms</a>
+      <span class="d"><i>Econometrica</i>, 2022</span>
+    </li>
+    <li>
+      <span class="t">Short-Term Fluctuations in Incidental Happiness and Economic Decision-Making: Experimental Evidence from a Sports Bar</span>
+      <span class="d">with Judd B. Kessler, James Nesbit and Andrew Schotter</span>
+      <span class="d"><i>Experimental Economics</i>, 2022</span>
+    </li>
+  </ul>
+</section>
+
+<section aria-labelledby="wps">
+  <h2 id="wps">Working Papers</h2>
+  <ul class="papers">
+    <li>
+      <a class="t" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4510675">Signaling by Taking Stands</a>
+      <span class="d">with Daniel Rappoport</span>
+      <span class="d">R&amp;R, <i>Journal of Political Economy</i></span>
+    </li>
+    <li>
+      <span class="t">Intraparty Politics and Dynamic Policy Polarization</span>
+      <span class="d">with Xiaoye Liao</span>
+      <span class="d">R&amp;R, <i>Journal of Economic Theory</i></span>
+    </li>
+  </ul>
+</section>
+
+<section aria-labelledby="wip">
+  <h2 id="wip">Work in Progress</h2>
+  <ul class="papers">
+    <li>
+      <span class="t">Signaling with Plausible Deniability</span>
+      <span class="d">with Daniel Rappoport</span>
+    </li>
+  </ul>
+</section>
+
+
+</main>
+</body>
+</html>
